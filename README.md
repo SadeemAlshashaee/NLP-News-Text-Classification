@@ -104,11 +104,6 @@ Running the notebook creates a `models/` directory containing trained classifier
 
 The pretrained classifier requires the corresponding Sentence Transformer encoder to generate embeddings during inference.
 
-## Team
-
-- Alia
-- Sara
-- Sadeem
 
 ## References and Acknowledgements
 
